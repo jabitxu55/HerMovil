@@ -44,6 +44,8 @@ El chat permite elegir entre varios proveedores de IA (OpenRouter, Groq, Gemini,
 - **Permisos:** solo acceso a Internet. Her no pide acceso a tus contactos, cámara, micrófono ni almacenamiento.
 - **Dependencias:** conexión a Internet y una clave API de uno de los proveedores admitidos (OpenRouter, Groq, Gemini, Claude o DeepSeek).
 - **Archivo de instalación:** `instalador_her.apk`.[⬇ Descargar la app (APK)](https://github.com/jabitxu55/HerMovil/releases/download/untagged-92a6f66dbad671b1bd78/instalador_her.apk)
+- todas las versiones [Ir al enlace](https://github.com/jabitxu55/HerMovil/releases)
+
 
 ### Instalación
 
